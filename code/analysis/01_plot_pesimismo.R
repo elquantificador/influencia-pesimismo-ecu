@@ -9,18 +9,9 @@ if(!require(ggplot2)) install.packages("ggplot2", repos = "http://cran.us.r-proj
 if(!require(patchwork)) install.packages("patchwork", repos = "http://cran.us.r-project.org")
 if(!require(here)) install.packages("here", repos = "http://cran.us.r-project.org")
 
-# Cargar datos
-url <- "https://raw.githubusercontent.com/laboratoriolide/americas-barometer/main/output/csv/ab_04_09.csv"
-
-# En el repositorio de LIDE el archivo se llama ab_04_09.csv, pero contiene
-# las rondas 2004 a 2019 (verificado). Se descarga solo si falta la copia local
-# de data/, para no sobrescribir el archivo versionado.
-if (!file.exists("data/ab_04_19.csv")) {
-  dir.create("data", recursive = TRUE, showWarnings = FALSE)
-  download.file(url, "data/ab_04_19.csv", mode = "wb")
-}
-
-df <- read.csv("data/ab_04_19.csv")
+# Cargar datos (la copia versionada o la que baja
+# code/cleaning/00_download_americas_barometer.R)
+df <- read.csv("data/raw/ab_04_19.csv")
 
 
 # Diseño Muestral 
@@ -164,7 +155,7 @@ graph_sit_econ_df <-
                      breaks = c(0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1),
                      labels = c('10', '20', '30', '40', '50', '60', '70', '80', '90', '100'))
 
-  ggsave("figures/grafico_pesimismo_econ.png",plot = graph_sit_econ_df, 
+  ggsave("outputs/graphs/grafico_pesimismo_econ.png",plot = graph_sit_econ_df, 
          device = "png", 
          width = 10, 
          height = 6, 
@@ -202,7 +193,7 @@ graph_pres_aprov_dic<-
                      breaks = c(0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1),
                      labels = c('10', '20', '30', '40', '50', '60', '70', '80', '90', '100'))
   
-ggsave("figures/grafico_desaprobacion_presidente.png",plot = graph_pres_aprov_dic, 
+ggsave("outputs/graphs/grafico_desaprobacion_presidente.png",plot = graph_pres_aprov_dic, 
         device = "png", 
         width = 10, 
         height = 6, 
@@ -221,7 +212,7 @@ graph_conjunto <-
                   theme = theme(plot.caption = element_text(color = "grey30", hjust = 0, face = 'italic'),
                                 plot.title = element_text(hjust = 0.5, face = 'bold', size = 17)))
 
-ggsave("figures/grafico_conjunto.png",plot = graph_conjunto, 
+ggsave("outputs/graphs/grafico_conjunto.png",plot = graph_conjunto, 
        device = "png", 
        width = 12.5, 
        height = 7, 
@@ -281,7 +272,7 @@ graph_sit_econ_unem_df <-
                      breaks = c(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7),
                      labels = c(0, '10', '20', '30', '40', '50', '60', '70'))
 
-ggsave("figures/grafico_pesimismo_vs_desempleo.png",
+ggsave("outputs/graphs/grafico_pesimismo_vs_desempleo.png",
        plot = graph_sit_econ_unem_df, 
        device = "png", 
        width = 10, 
@@ -362,7 +353,7 @@ graph_sit_pol_df <-
                      breaks = c(0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8),
                      labels = c('10', '20', '30', '40', '50', '60', '70', '80'))
 
-ggsave("figures/grafico_desconfianza_politica.png",plot = graph_sit_pol_df, 
+ggsave("outputs/graphs/grafico_desconfianza_politica.png",plot = graph_sit_pol_df, 
        device = "png", 
        width = 10, 
        height = 6, 
