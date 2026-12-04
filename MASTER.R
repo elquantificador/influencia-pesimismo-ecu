@@ -14,7 +14,8 @@ library(purrr)
 
 pipeline_scripts <- c(
   "code/cleaning/00_download_americas_barometer.R",
-  "code/analysis/01_plot_pesimismo.R"
+  "code/analysis/01_plot_pesimismo.R",
+  "code/analysis/02_export_observable_json.R"
 )
 
 # 1. Run the pipeline ----

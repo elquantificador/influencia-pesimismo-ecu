@@ -1,0 +1,124 @@
+{
+  "id": "pesimismo-2023-grafico2",
+  "kind": "line-ci",
+  "config": {
+    "x": "year",
+    "y": "value",
+    "low": "low",
+    "high": "high",
+    "series": "series",
+    "value_format": "percent_points",
+    "y_domain": [0, 70],
+    "y_ticks": [0, 10, 20, 30, 40, 50, 60, 70],
+    "palette": {
+      "Pesimismo situación económica del país": "#a7ba42",
+      "Desempleo": "#9DC183"
+    },
+    "heading": {
+      "title": "Pesimismo Económico vs. Desempleo",
+      "subtitle": "Porcentaje de pesimismo ante la economía del país vs. Porcentaje de desempleo"
+    },
+    "source_note": "El % que se ve pesimista ante la situación económica del país se calcula para quienes consideran que el escenario actual es peor que hace 12 meses. El % de desempleo se calcula agrupando a las personas que no tienen trabajo, tanto quienes activamente buscan empleo como quienes no lo hacen. Las líneas punteadas en gris representan los límites inferiores y superiores del intervalo de confianza al 95%. Fuente: El Barómetro de las Américas por el Proyecto de Opinión Pública de América Latina (LAPOP), www.LapopSurveys.org."
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "year": "2004",
+      "series": "Pesimismo situación económica del país",
+      "value": 46.7207,
+      "low": 43.5721,
+      "high": 49.8693
+    },
+    {
+      "year": "2006",
+      "series": "Pesimismo situación económica del país",
+      "value": 47.9685,
+      "low": 44.8983,
+      "high": 51.0387
+    },
+    {
+      "year": "2008",
+      "series": "Pesimismo situación económica del país",
+      "value": 36.3169,
+      "low": 32.9687,
+      "high": 39.665
+    },
+    {
+      "year": "2010",
+      "series": "Pesimismo situación económica del país",
+      "value": 30.5578,
+      "low": 28.5791,
+      "high": 32.5365
+    },
+    {
+      "year": "2012",
+      "series": "Pesimismo situación económica del país",
+      "value": 23.0455,
+      "low": 20.2367,
+      "high": 25.8544
+    },
+    {
+      "year": "2014",
+      "series": "Pesimismo situación económica del país",
+      "value": 19.9457,
+      "low": 17.725,
+      "high": 22.1664
+    },
+    {
+      "year": "2016",
+      "series": "Pesimismo situación económica del país",
+      "value": 63.5162,
+      "low": 60.6846,
+      "high": 66.3478
+    },
+    {
+      "year": "2019",
+      "series": "Pesimismo situación económica del país",
+      "value": 63.8033,
+      "low": 61.2423,
+      "high": 66.3643
+    },
+    {
+      "year": "2008",
+      "series": "Desempleo",
+      "value": 7.8079,
+      "low": 6.2586,
+      "high": 9.3572
+    },
+    {
+      "year": "2010",
+      "series": "Desempleo",
+      "value": 8.6261,
+      "low": 6.8886,
+      "high": 10.3635
+    },
+    {
+      "year": "2012",
+      "series": "Desempleo",
+      "value": 8.445,
+      "low": 6.7846,
+      "high": 10.1055
+    },
+    {
+      "year": "2014",
+      "series": "Desempleo",
+      "value": 10.0608,
+      "low": 8.0143,
+      "high": 12.1072
+    },
+    {
+      "year": "2016",
+      "series": "Desempleo",
+      "value": 22.8869,
+      "low": 20.5299,
+      "high": 25.2438
+    },
+    {
+      "year": "2019",
+      "series": "Desempleo",
+      "value": 19.4771,
+      "low": 17.1773,
+      "high": 21.7769
+    }
+  ]
+}
